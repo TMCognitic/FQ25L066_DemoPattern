@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="BStorm.Tools.Pattern/BStorm.Tools.Pattern.csproj" />
+  <Project Path="FQ25L066_DemoPattern/FQ25L066_DemoPattern.csproj" />
+</Solution>
